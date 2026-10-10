@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-15052023-028212";"";
+"REFERENCE";"EG2-4CX";"";
+"TraceParts.PartTitle";"Electric Gripper EG2-4CX";"";
+"TraceParts.InstanceId";"90-15052023-02821278P2ST6ENTHNY6M228NL8S6AD";"";
+"SUPPLIER";"Beijing Inspire-Robots Technology Co., Ltd.";"";
+"DESIGN";"Electric Gripper EG2-4CX";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.0";"";

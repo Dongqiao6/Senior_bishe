@@ -1,0 +1,41 @@
+﻿# ================================================
+# 只允许跟踪 hdj / TCDS19 code / my_sim 三个目录
+# 其他顶层文件夹、压缩包一律忽略
+# ================================================
+
+# --- 其他顶层文件夹 ---
+/bullet3-master/
+/lerobot-mujoco-tutorial-master/
+/manipulator_grasp-master/
+/mujoco-3.6.0-windows-x86_64/
+/my_sim_mujoco/
+/panda_grasp_sim_2-main/
+/pybullet_ur5_robotiq-robotflow/
+/PyDMPs_Chauby-master/
+/ROS-master/
+
+# --- 顶层压缩包 / 杂项文件 ---
+/*.zip
+/*.rar
+/*.7z
+/createMultiBodyBatch.json_0.json
+/temp_dmp_*.txt
+/命令.txt
+
+# --- 三个文件夹内部要排除的大文件 ---
+hdj/recordings/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.bag
+
+# --- Python 缓存 ---
+__pycache__/
+*.pyc
+*.pyo
+
+# --- 系统文件 ---
+Thumbs.db
+.DS_Store
+desktop.ini

@@ -1,0 +1,17 @@
+Mediapipe的指南：
+https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker/python?hl=zh-cn#video_1
+
+
+机械臂肩部奇异科普：
+https://develop.realman-robotics.com/blog/arm/roboticSingularity/
+
+elite透传（SDK）：
+https://bbs.elibot.cn/forum/detail/topic/324.html、
+
+基于PID控制策略的机械臂轨迹跟踪控制：
+https://www.hanspub.org/journal/paperinformation?paperid=51635
+
+elite脸部特征识别(只是视频）：
+https://www.bilibili.com/video/BV1AG4y1E7QX/?spm_id_from=333.1387.homepage.video_card.click
+
+

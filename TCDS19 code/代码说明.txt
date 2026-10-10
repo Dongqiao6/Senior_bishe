@@ -1,0 +1,9 @@
+“记录复现”文件夹：
+1.record.py 记录力和位置
+2.reproduce.py 轨迹复现
+
+“处理”文件夹：
+1.dmp.py 封装了DMP的类
+2.process_a.py  对齐数据
+3.process_b.py  dmp拓展力
+3.process_c.py  dmp拓展位置
